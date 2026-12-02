@@ -44,9 +44,33 @@ jobs:
           TZ: Europe/Paris
         run: echo "date=$(date +'%Y-%m-%d %H:%M')" >> $GITHUB_OUTPUT
 
+      # --- Alternative documentée : signer les commits avec l'identite personnelle ---
+      # Pour revenir a des commits signes "SyntaxError4Life" (auteur ET committer),
+      # remplacer le bloc "run:" ci-dessous par les lignes suivantes :
+      #
+      #   git config user.name "SyntaxError4Life"
+      #   git config user.email "184218508+SyntaxError4Life@users.noreply.github.com"
+      #   git add -A .github/stats/
+      #   if ! git diff --cached --quiet; then
+      #     git commit -m "Update stats SVGs [${{ steps.date.outputs.date }}]"
+      #     git push
+      #   fi
+      #
+      # Ancienne variante avec l'action tierce (supprimee), a remettre a la place du "run:" :
+      #
+      #   uses: stefanzweifel/git-auto-commit-action@v5
+      #   with:
+      #     commit_message: 'Update stats SVGs [${{ steps.date.outputs.date }}]'
+      #     file_pattern: '.github/stats/*.svg'
+      #     skip_fetch: true
+      #     commit_author: SyntaxError4Life <184218508+SyntaxError4Life@users.noreply.github.com>
+      #
       - name: Commit and push SVGs
-        uses: stefanzweifel/git-auto-commit-action@v5
-        with:
-          commit_message: 'Update stats SVGs [${{ steps.date.outputs.date }}]'
-          file_pattern: '.github/stats/*.svg'
-          skip_fetch: true
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A .github/stats/
+          if ! git diff --cached --quiet; then
+            git commit -m "Update stats SVGs [${{ steps.date.outputs.date }}]"
+            git push
+          fi
