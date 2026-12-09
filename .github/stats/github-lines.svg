@@ -1,7 +1,7 @@
 <svg width="600" height="280" xmlns="http://www.w3.org/2000/svg">
     <rect width="100%" height="100%" fill="#000000"/>
     <text x="20" y="270" fill="#888888" font-family="monospace" font-size="12" opacity="0">
-        <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="2.98s" fill="freeze"/>Total: 4,854 lines</text>
+        <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="2.98s" fill="freeze"/>Total: 4,858 lines</text>
     
         <g transform="translate(20, 15)">
             <text x="0" y="18" fill="#ffffff" font-family="monospace" font-size="14" opacity="0">
@@ -37,10 +37,10 @@
             <text x="0" y="18" fill="#ffffff" font-family="monospace" font-size="14" opacity="0">
                 <animate attributeName="opacity" from="0" to="1" dur="0.12s" begin="1.68s" fill="freeze"/>Shell</text>
             <rect x="120" y="4" height="22" fill="#ffffff" opacity="0.8">
-                <animate attributeName="width" from="0" to="5.386044043512868" dur="0.4s" begin="1.73s" fill="freeze"/>
+                <animate attributeName="width" from="0" to="5.757495356858583" dur="0.4s" begin="1.73s" fill="freeze"/>
             </rect>
-            <text x="130.38604404351287" y="18" fill="#aaaaaa" font-family="monospace" font-size="13" opacity="0">
-                <animate attributeName="opacity" from="0" to="1" dur="0.15s" begin="1.92s" fill="freeze"/>58 (1.2%)</text>
+            <text x="130.75749535685858" y="18" fill="#aaaaaa" font-family="monospace" font-size="13" opacity="0">
+                <animate attributeName="opacity" from="0" to="1" dur="0.15s" begin="1.92s" fill="freeze"/>62 (1.3%)</text>
         </g>
         
         <g transform="translate(20, 135)">
