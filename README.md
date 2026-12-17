@@ -1,5 +1,4 @@
-![](content/black_hole.gif)
-<!-- https://giphy.com/gifs/loop-space-circle-cqv1ehyeR4KigaiHRa --> 
+<img src="content/banner.svg" width="100%" alt="Logikisto">
 
 <p align="center">
   <strong>SyntaxError4Life</strong><br>
